@@ -6,6 +6,27 @@ Sistem ini **bukan alat diagnosis**. Semua artifact menetapkan
 `clinical_use_allowed=false`; model dan dataset berlisensi nonkomersial tidak boleh
 dipakai secara komersial.
 
+## Daftar onnx dan sha-256
+
+1. 
+
+./artifacts/risk_v2/stable_two_stage_logistic.onnx
+
+bb35bd41cf4b68c709e01d3c53fa39648592c9348d9703e6579ac2bca3417e8f
+
+2. 
+
+./artifacts/food/experiments/segformer_b0.onnx
+
+a4cab06f62b9f5ce0a440cd97dd527ec05f9218db75059dec655afa1a7023868
+
+3. 
+
+./artifacts/food/recognizer.onnx
+
+d41d6766fb8b41ad9c7f94678c76a8158c61ed0c9c97dc51e36b16222b025595
+
+
 ## Status implementasi yang jujur
 
 Pipeline tidak memakai kohort, gambar, peserta, SMOTE, atau label sintetis. Baseline
