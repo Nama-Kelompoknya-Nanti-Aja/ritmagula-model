@@ -83,7 +83,7 @@ ONNX Runtime CPU; PyTorch dibutuhkan saat training, bukan pada request path.
 Python 3.12 direkomendasikan.
 
 ```powershell
-cd model
+cd ritmagula-model
 python -m venv .venv
 .venv\Scripts\pip.exe install -r requirements-dev.txt
 $env:PYTHONPATH = "src"
