@@ -3,7 +3,8 @@ from pathlib import Path
 
 import numpy as np
 import pytest
-import torch
+
+torch = pytest.importorskip("torch", reason="training dependencies are optional")
 
 from ritmagula.food_models import CGMacrosNutritionRegressor, segmentation_training_loss
 from ritmagula.food_engine import FoodEngine

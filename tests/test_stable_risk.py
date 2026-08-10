@@ -1,7 +1,9 @@
 import json
 from pathlib import Path
 
-import torch
+import pytest
+
+torch = pytest.importorskip("torch", reason="training dependencies are optional")
 
 from ritmagula.stable_risk import TwoStageRiskLogistic
 

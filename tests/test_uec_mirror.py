@@ -5,6 +5,8 @@ import io
 import pytest
 from PIL import Image
 
+pytest.importorskip("pyarrow.parquet", reason="training dependencies are optional")
+
 from scripts.prepare_uec_mirror import validate_pair
 
 
