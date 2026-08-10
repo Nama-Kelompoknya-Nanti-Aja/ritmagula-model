@@ -6,6 +6,10 @@ Sistem ini **bukan alat diagnosis**. Semua artifact menetapkan
 `clinical_use_allowed=false`; model dan dataset berlisensi nonkomersial tidak boleh
 dipakai secara komersial.
 
+## Tautan huggingface
+
+[Hugging Face Model](https://huggingface.co/AufaSatriatama/ritmagula)
+
 ## Daftar onnx dan sha-256
 
 1. 
